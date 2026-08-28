@@ -1,0 +1,276 @@
+body {
+    background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 50px 0;
+}
+
+.card {
+    width: 95%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 45px 50px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.card-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    color: #2c3e50;
+    margin: 0;
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+
+.subtitle {
+    color: #6c757d;
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* === 3 Kolom sejajar & rata tinggi === */
+.form-sections {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.form-section {
+    background: #f8f9fa;
+    padding: 25px 28px;
+    border-radius: 14px;
+    border: 1px solid #e9ecef;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: all 0.3s ease;
+}
+
+/* Efek hover lembut */
+.form-section:hover {
+    background: #ffffff;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 1.25rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* === Input, Select, Textarea === */
+input, select, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #ffffff;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #43cea2;
+    box-shadow: 0 0 0 4px rgba(67, 206, 162, 0.1);
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Select dropdown icon */
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%232c3e50' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 15px;
+    padding-right: 45px;
+}
+
+/* === Button === */
+button {
+    width: 100%;
+    background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%);
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(67, 206, 162, 0.3);
+}
+
+/* === Notifikasi === */
+.error, .success {
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+}
+
+.error {
+    background-color: #fff5f5;
+    color: #dc3545;
+    border-left: 4px solid #dc3545;
+}
+
+.success {
+    background-color: #f0fff4;
+    color: #28a745;
+    border-left: 4px solid #28a745;
+}
+
+/* === Link login === */
+.login-link {
+    text-align: center;
+    margin-top: 25px;
+    color: #6c757d;
+}
+
+.login-link a {
+    color: #43cea2;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.login-link a:hover {
+    color: #185a9d;
+}
+
+/* === Responsif === */
+@media (max-width: 992px) {
+    .form-sections {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 30px;
+        margin: 20px;
+    }
+
+    h2 {
+        text-align: left;
+    }
+}
+
+/* === Admin Sidebar === */
+.admin-sidebar {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    color: #ecf0f1;
+    width: 250px;
+    position: fixed;
+    height: 100%;
+    overflow-y: auto;
+    transition: width 0.3s ease;
+}
+
+.admin-sidebar:hover {
+    width: 260px;
+}
+
+.admin-sidebar .sidebar-header {
+    padding: 25px;
+    text-align: center;
+    border-bottom: 1px solid #4a627a;
+}
+
+.admin-sidebar .sidebar-header h1 {
+    color: #ecf0f1;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.admin-sidebar nav ul {
+    padding: 20px 0;
+}
+
+.admin-sidebar nav ul li a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 25px;
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 1.1rem;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.admin-sidebar nav ul li a:hover {
+    background-color: #4a627a;
+    color: #ffffff;
+    transform: translateX(5px);
+}
+
+.admin-sidebar nav ul li a .icon {
+    font-size: 1.3rem;
+}
+
+.admin-sidebar nav ul li a .nav-text {
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.admin-sidebar.collapsed .nav-text {
+    opacity: 0;
+}
+
+.admin-sidebar .logout-link {
+    margin-top: 30px;
+    border-top: 1px solid #4a627a;
+    padding-top: 20px;
+}
+
+.admin-sidebar .logout-link a {
+    background: #e74c3c;
+}
+
+.admin-sidebar .logout-link a:hover {
+    background: #c0392b;
+}
+
+/* === Main Content === */
+.main-content {
+    margin-left: 250px;
+    transition: margin-left 0.3s ease;
+}
+
+.admin-sidebar.collapsed + .main-content {
+    margin-left: 80px;
+}
