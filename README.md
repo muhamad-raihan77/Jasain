@@ -65,33 +65,10 @@ http://localhost/Jasain/
 
 ---
 
-## 🔐 Akun Demo untuk Testing
-
-Semua password akun bawaan demo adalah: **`admin123`** (atau sesuai username).
-
-| Role | Username | Email | Password |
-| :--- | :--- | :--- | :--- |
-| **Administrator** | `admin` | `admin@jasain.com` | `admin123` |
-| **Provider** | `provider1` | `provider@jasain.com` | `admin123` |
-| **Customer** | `customer1` | `customer@jasain.com` | `admin123` |
-
 ---
+Security
 
-## 🔒 Fitur Keamanan (Anti-Hacking & Anti-Malware)
-
-Aplikasi ini telah diperbaiki dan dilengkapi proteksi keamanan:
-
-1. **SQL Injection Prevention**: Seluruh query database menggunakan **PDO Prepared Statements** dengan parameter binding.
-2. **Password Security**: Menggunakan algoritma hash **Bcrypt** (`PASSWORD_DEFAULT`), tidak ada password plain text.
-3. **Anti-Malware & Web Shell Prevention**:
-   - Direktori `uploads/` dilindungi file `.htaccess` yang mematikan eksekusi script PHP/CGI/Python/Shell.
-   - Sistem upload tiket bantuan memvalidasi **MIME Type** asli melalui `finfo` dan whitelist ekstensi file (`jpg`, `jpeg`, `png`, `pdf`).
-   - File yang diunggah otomatis diganti namanya menjadi hash unik acak (`random_bytes`).
-4. **Security HTTP Headers**:
-   - `X-Frame-Options: SAMEORIGIN` (mencegah Clickjacking)
-   - `X-Content-Type-Options: nosniff` (mencegah MIME confusion attack)
-   - `X-XSS-Protection: 1; mode=block` (mencegah Cross-Site Scripting)
-5. **Git Protection**: File `.gitignore` mencegah file sensitif (`.env`, log server, upload pengguna) bocor ke repository publik.
+Jasain menerapkan praktik keamanan dasar pada autentikasi, database, file upload, dan pengelolaan konfigurasi.
 
 ---
 
@@ -148,6 +125,4 @@ Jasain/
 ```
 
 ---
-
-## 📄 Lisensi
-Proyek ini dibuat untuk keperluan pembelajaran dan pengembangan aplikasi marketplace jasa.
+pembelajaran 
